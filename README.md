@@ -17,16 +17,16 @@
 
 | 分类 | 数量 | 收录举例 |
 | --- | ---: | --- |
-| [网站](https://merrier.wang/awesome-picks/#website) | 403 | Rainy Mood、Grabient、Shields.io |
-| [软件](https://merrier.wang/awesome-picks/#app) | 68 | Obsidian、Snipaste、Downie |
-| [浏览器扩展](https://merrier.wang/awesome-picks/#extension) | 70 | Automa、Octotree、划词翻译 |
-| [游戏](https://merrier.wang/awesome-picks/#game) | 60 | 塞尔达传说：荒野之息、星露谷物语、元气骑士 |
-| [桌游](https://merrier.wang/awesome-picks/#boardgame) | 0 | 暂未收录 |
-| [剧集](https://merrier.wang/awesome-picks/#series) | 5 | 地下交通站、工作细胞、国家宝藏 |
-| [电影](https://merrier.wang/awesome-picks/#movie) | 4 | 悟空、Life in A Day、珠峰清道夫 |
-| [书籍](https://merrier.wang/awesome-picks/#book) | 17 | CSS Secrets、大话数据结构、小狗钱钱 |
-| [玩具](https://merrier.wang/awesome-picks/#toy) | 227 | 乐高千年隼、变形金刚、漫威手办 |
-| **[全部推荐](https://merrier.wang/awesome-picks/#all)** | **854** | |
+| [网站](https://merrier.wang/awesome-picks/#website) | 483 | Rainy Mood、Grabient、Shields.io |
+| [软件](https://merrier.wang/awesome-picks/#app) | 145 | Obsidian、Snipaste、Downie |
+| [浏览器扩展](https://merrier.wang/awesome-picks/#extension) | 72 | Automa、Octotree、划词翻译 |
+| [游戏](https://merrier.wang/awesome-picks/#game) | 85 | 塞尔达传说：荒野之息、星露谷物语、元气骑士 |
+| [桌游](https://merrier.wang/awesome-picks/#boardgame) | 49 | 花火、马戏星探、卡坦岛 |
+| [剧集](https://merrier.wang/awesome-picks/#series) | 55 | 地下交通站、工作细胞、国家宝藏 |
+| [电影](https://merrier.wang/awesome-picks/#movie) | 54 | 悟空、Life in A Day、珠峰清道夫 |
+| [书籍](https://merrier.wang/awesome-picks/#book) | 102 | CSS Secrets、大话数据结构、小狗钱钱 |
+| [玩具](https://merrier.wang/awesome-picks/#toy) | 409 | 乐高千年隼、变形金刚、漫威手办 |
+| **[全部推荐](https://merrier.wang/awesome-picks/#all)** | **1454** | |
 
 ## 逛逛各个栏目
 

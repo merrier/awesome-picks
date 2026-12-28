@@ -35,6 +35,11 @@ function dates(p) {
     ${p.updatedAt ? `<span>更新 · <time>${p.updatedAt}</time></span>` : ''}</div>`
 }
 
+function relatedLinks(p) {
+  return (p.links || []).map(({ label, url }) =>
+    `<a href="${escapeText(url)}" target="_blank" rel="noopener noreferrer">${escapeText(label)} ↗</a>`).join(' ')
+}
+
 function websiteDetails(p) {
   return `
     ${p.id === 'rainy' || p.id === 'grabient' ? `<img src="./images/${p.id}.webp" alt="">` : ''}
@@ -47,8 +52,11 @@ function websiteDetails(p) {
       <div class="meta">${escapeText(join([p.category, ...p.tags]))}</div>
       <a href="${escapeText(p.url)}" target="_blank" rel="noopener noreferrer">打开网站 ↗</a>
       ${dates(p)}
-      <hr>
-      <div class="meta">网页信息 · ${p.checkedAt} 核验</div>
+      ${p.notes ? `<p>${escapeText(p.notes)}</p>` : ''}
+      ${p.history ? `<p class="meta">原文记录 · ${escapeText(p.history)}</p>` : ''}
+      ${p.linkStatus ? `<span class="meta">${escapeText(p.linkStatus)}</span>` : ''}
+      ${relatedLinks(p)}
+      ${p.checkedAt ? `<hr><div class="meta">网页信息 · ${p.checkedAt} 核验</div>` : ''}
       ${p.siteTitle ? `<b>${escapeText(p.siteTitle)}</b>` : ''}
       ${p.description ? `<p>${escapeText(p.description)}</p>` : ''}
     </div>`
@@ -71,7 +79,7 @@ function metadata(p) {
     case 'book': return join([p.authors?.join('、'), p.tags?.[0] || p.category])
     case 'boardgame': return `${range(p.players)}人 · ${range(p.duration)}分钟`
     case 'movie': return join([p.category, p.minutes && p.minutes + ' 分钟', p.douban?.score ? '豆瓣 ' + p.douban.score : p.year])
-    case 'series': return join([p.category, p.scope, p.douban?.score && '豆瓣 ' + p.douban.score, p.episodes && p.episodes + ' 集', p.status])
+    case 'series': return join([p.category, p.season ? `第 ${p.season} 季` : p.scope, p.douban?.score && '豆瓣 ' + p.douban.score, p.episodes && p.episodes + ' 集', p.status])
     case 'website': return p.category
   }
 }
@@ -108,10 +116,11 @@ function details(p) {
       ${price ? `<p><a href="${price.sourceUrl}" target="_blank" rel="noopener">${price.variant}参考价
         ${price.currency} ${price.amount}${price.period ? '/' + price.period : ''} ↗</a> · ${price.checkedAt}</p>` : ''}
       ${p.source ? `<a href="${escapeText(p.source)}" target="_blank" rel="noopener">${p.type === 'book' && p.title !== 'Web 实战' ? '读书笔记' : '查看原文'} ↗</a>` : ''}
-      ${p.type === 'app' && !p.source ? '<span class="meta">摘自软件推荐草稿</span>' : ''}
+      ${p.type === 'app' && !p.source ? `<span class="meta">摘自${escapeText(p.origin || '软件推荐草稿')}</span>` : ''}
       ${p.linkStatus ? `<span class="meta">${escapeText(p.linkStatus)}</span>` : ''}
       ${p.url ? `<a href="${escapeText(p.url)}" target="_blank" rel="noopener noreferrer">${p.linkLabel || link[p.type] || '访问官网'} ↗</a>` : ''}
       ${dates(p)}
+      ${relatedLinks(p)}
       ${p.linkCheckedAt ? `<small class="checked">链接检查 · ${p.linkCheckedAt}</small>` : ''}
       ${p.imageSource && p.imageSource !== p.url && p.imageSource !== douban?.url && p.imageSource !== metacritic?.url
         ? `<a class="credit" href="${escapeText(p.imageSource)}" target="_blank" rel="noopener noreferrer">${p.imageNote || '图片来源'} ↗</a>` : ''}
