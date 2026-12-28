@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 240" role="img" aria-labelledby="title">
+  <title id="title">Merrier’s Picks · 个人推荐架</title>
+  <rect width="1100" height="240" rx="18" fill="#fcf7ee"/>
+  <defs>
+    <path id="star" d="M0-14Q2-2 12 0Q2 2 0 14Q-2 2-12 0Q-2-2 0-14Z"/>
+    <g id="edge" fill="none" stroke="#dfc6ae" stroke-width="1.5">
+      <path d="M-12 36Q106 42 158 144T304 258M-12 49Q99 55 149 151T274 258M-12 62Q89 68 139 157T244 258M-12 75Q79 81 129 163T214 258M-12 88Q69 94 119 169T184 258"/>
+    </g>
+  </defs>
+  <use xlink:href="#edge"/>
+  <use xlink:href="#edge" transform="translate(1100 240) rotate(180)"/>
+  <g fill="#b63c1b">
+    <use xlink:href="#star" x="165" y="61"/>
+    <use xlink:href="#star" x="936" y="177"/>
+    <path transform="translate(222 52) scale(1.16)" d="M6 38Q28 36 46 52V92Q30 79 6 78ZM94 38Q72 36 54 52V92Q70 79 94 78ZM50 4Q54 21 71 24Q54 28 50 44Q46 28 29 24Q46 21 50 4Z"/>
+  </g>
+  <g fill="#cf934a">
+    <use xlink:href="#star" transform="translate(139 79) scale(.48)"/>
+    <use xlink:href="#star" transform="translate(961 155) scale(.48)"/>
+  </g>
+  <text x="362" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="bold" letter-spacing="-3" fill="#261d17">Merrier’s Picks</text>
+  <text x="367" y="172" font-family="Arial, sans-serif" font-size="17" letter-spacing="5.5" fill="#984020">AWESOME PICKS</text>
+  <path d="M610 165H858" stroke="#d9b89b" stroke-width="2"/>
+</svg>
