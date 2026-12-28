@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Merrier’s Picks · 推荐架</title>
+  <link rel="stylesheet" href="./picks.css">
+  <script type="module" src="./picks.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#home">Merrier’s Picks<sup>✿</sup></a>
+    <a class="blog" href="https://merrier.wang/">Merrier 的博客 ↗</a>
+    <nav aria-label="推荐分类"></nav>
+    <label class="search">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg>
+      <input type="search" aria-label="搜索推荐" placeholder="搜索名称或标签">
+    </label>
+  </header>
+  <main>
+    <a class="hero" href="#rain">
+      <span>主题精选　/　01</span>
+      <h1>下雨天，<br>一个人在家</h1>
+      <strong>看这份清单　↗</strong>
+    </a>
+    <section>
+      <div class="bar">
+        <h2></h2>
+        <small role="status"></small>
+        <a id="more" href="#all">查看全部 ↗</a>
+        <div class="controls">
+          <select id="category" aria-label="分类" hidden></select>
+          <div id="tag-picker" hidden>
+            <input id="tag" role="combobox" aria-label="标签" aria-autocomplete="list"
+              aria-controls="tag-list" aria-expanded="false" placeholder="全部标签" autocomplete="off">
+            <div id="tag-list" role="listbox" aria-label="匹配的标签" hidden></div>
+          </div>
+          <select id="sort" aria-label="排序"><option value="recent">最新收录</option><option value="oldest">最早收录</option><option value="name">按名称</option></select>
+        </div>
+      </div>
+      <div id="filters"></div>
+      <div id="grid" class="grid"></div>
+      <div id="empty" hidden>没有匹配的推荐。<button>清除筛选</button></div>
+    </section>
+    <section id="latest" hidden>
+      <div class="bar"><h2>最近收录</h2><a href="#all">查看全部 ↗</a></div>
+      <div class="grid"></div>
+    </section>
+  </main>
+  <footer><a href="#home">推荐架首页</a>　·　<a href="https://merrier.wang/">返回博客</a>　·　<a href="https://github.com/merrier/awesome-websites">原始收藏库 ↗</a><p>网站来自原收藏库，其他条目整理自博客与软件草稿。星级来自原文，平台评分附核对日期。价格为历史记录。</p></footer>
+  <dialog aria-labelledby="title">
+    <form method="dialog"><button aria-label="关闭">×</button></form>
+    <article></article>
+  </dialog>
+</body>
+</html>
